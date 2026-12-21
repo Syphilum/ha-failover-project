@@ -1,0 +1,19 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: "haproxy"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["haproxy:8404"]
+
+  - job_name: "backend-primary"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["backend-primary:8000"]
+
+  - job_name: "backend-standby"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["backend-standby:8000"]

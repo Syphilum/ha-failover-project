@@ -1,0 +1,14 @@
+.env
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+jmeter/results.jtl
+jmeter/report/
+jmeter/*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
